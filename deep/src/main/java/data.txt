@@ -1,0 +1,3 @@
+Car{color='blue', isElectric=true, brand='tesla', model='model-x'}
+Car{color='blue', isElectric=true, brand='tesla', model='model-x'}
+Car{color='blue', isElectric=true, brand='tesla', model='model-x'}
